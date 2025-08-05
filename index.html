@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dicee</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="./responsive.css">
+    <link
+      href="https://fonts.googleapis.com/css?family=Indie+Flower|Lobster"
+      rel="stylesheet"
+    />
+  </head>
+  <body onload="myFunction()">
+    <div class="container">
+      <h1></h1>
+      <h1>Refresh Me</h1>
+      <div class="dice">
+        <p>Player 1</p>
+        <img class="img1" src="./images/dice1.png" />
+      </div>
+
+      <div class="dice">
+        <p>Player 2</p>
+        <img class="img2" src="./images/dice1.png" />
+      </div>
+    </div>
+
+    <footer>www 🎲 Madesha s 🎲 com</footer>
+    <script>
+      function myFunction(){
+        var a=Math.floor(Math.random()*6+1);
+        var b=Math.floor(Math.random()*6+1);
+        console.log(a);
+        console.log(b);
+        
+        if(a===2){
+         document.querySelector(".img1").setAttribute("src","./images/dice2.png");
+        }
+        else if(a==3){
+           document.querySelector(".img1").setAttribute("src","./images/dice3.png");
+        }
+          else if(a==4){
+           document.querySelector(".img1").setAttribute("src","./images/dice4.png");
+        }
+          else if(a==5){
+           document.querySelector(".img1").setAttribute("src","./images/dice5.png");
+        }
+          else if(a==6){
+           document.querySelector(".img1").setAttribute("src","./images/dice6.png");
+        }  else{
+           document.querySelector(".img1").setAttribute("src","./images/dice1.png");
+        }
+        //for player-2
+           if(b===2){
+         document.querySelector(".img2").setAttribute("src","./images/dice2.png");
+        }
+        else if(b==3){
+           document.querySelector(".img2").setAttribute("src","./images/dice3.png");
+        }
+          else if(b==4){
+           document.querySelector(".img2").setAttribute("src","./images/dice4.png");
+        }
+          else if(b==5){
+           document.querySelector(".img2").setAttribute("src","./images/dice5.png");
+        }
+          else if(b==6){
+           document.querySelector(".img2").setAttribute("src","./images/dice6.png");
+        }  else{
+           document.querySelector(".img2").setAttribute("src","./images/dice1.png");
+        }
+        
+        
+        
+        if(a>b){
+          document.querySelector(".container h1").innerHTML="Result:🚩player 1 wins";
+        }
+        else if(b>a){
+          document.querySelector(".container h1").innerHTML="Result:player2 wins🚩";
+        }
+        else{
+         document.querySelector(".container h1").innerHTML="Result:Draw";
+        }
+       }
+    </script>
+  </body>
+</html>
