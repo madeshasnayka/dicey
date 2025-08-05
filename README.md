@@ -1,2 +1,2 @@
-# dicey
+# dicee
 refresh it
